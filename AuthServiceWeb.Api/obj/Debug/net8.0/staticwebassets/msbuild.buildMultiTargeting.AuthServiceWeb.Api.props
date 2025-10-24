@@ -1,0 +1,3 @@
+﻿<Project>
+  <Import Project="../build/AuthServiceWeb.Api.props" />
+</Project>

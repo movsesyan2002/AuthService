@@ -1,0 +1,12 @@
+/home/davit/Desktop/Backend/AuthService/AuthServiceCoreLayer/bin/Debug/net8.0/AuthServiceCoreLayer.deps.json
+/home/davit/Desktop/Backend/AuthService/AuthServiceCoreLayer/bin/Debug/net8.0/AuthServiceCoreLayer.dll
+/home/davit/Desktop/Backend/AuthService/AuthServiceCoreLayer/bin/Debug/net8.0/AuthServiceCoreLayer.pdb
+/home/davit/Desktop/Backend/AuthService/AuthServiceCoreLayer/obj/Debug/net8.0/AuthServiceCoreLayer.GeneratedMSBuildEditorConfig.editorconfig
+/home/davit/Desktop/Backend/AuthService/AuthServiceCoreLayer/obj/Debug/net8.0/AuthServiceCoreLayer.AssemblyInfoInputs.cache
+/home/davit/Desktop/Backend/AuthService/AuthServiceCoreLayer/obj/Debug/net8.0/AuthServiceCoreLayer.AssemblyInfo.cs
+/home/davit/Desktop/Backend/AuthService/AuthServiceCoreLayer/obj/Debug/net8.0/AuthServiceCoreLayer.csproj.CoreCompileInputs.cache
+/home/davit/Desktop/Backend/AuthService/AuthServiceCoreLayer/obj/Debug/net8.0/AuthServiceCoreLayer.sourcelink.json
+/home/davit/Desktop/Backend/AuthService/AuthServiceCoreLayer/obj/Debug/net8.0/AuthServiceCoreLayer.dll
+/home/davit/Desktop/Backend/AuthService/AuthServiceCoreLayer/obj/Debug/net8.0/refint/AuthServiceCoreLayer.dll
+/home/davit/Desktop/Backend/AuthService/AuthServiceCoreLayer/obj/Debug/net8.0/AuthServiceCoreLayer.pdb
+/home/davit/Desktop/Backend/AuthService/AuthServiceCoreLayer/obj/Debug/net8.0/ref/AuthServiceCoreLayer.dll

@@ -1,0 +1,11 @@
+{
+  "Version": 1,
+  "Hash": "XUtoLTEuDETQnkP6oU+Gc6DMVk043SKLDPALxyRXTgI=",
+  "Source": "AuthServiceWeb.Api",
+  "BasePath": "_content/AuthServiceWeb.Api",
+  "Mode": "Default",
+  "ManifestType": "Build",
+  "ReferencedProjectsConfiguration": [],
+  "DiscoveryPatterns": [],
+  "Assets": []
+}
